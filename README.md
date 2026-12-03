@@ -28,5 +28,4 @@
 
 ## 📫 Get in touch
 
-- LinkedIn: [linkedin.com/in/paulpacurar](https://linkedin.com/in/paulpacurar)
-- Email: ppaul.dev@gmail.com
+- LinkedIn: [linkedin.com/in/paulpacurar](https://linkedin.com/in/paulpacurar), the best way to reach me
